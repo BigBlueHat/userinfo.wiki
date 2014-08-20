@@ -1,6 +1,7 @@
 Basic user info look-up flow:
 
-```                                                       +---------------+
+```
+                                                          +---------------+
 http://byoung@bigbluehat.com/    +------------------>     |               |
                                                           |               |
                                   GET /                   |               |
